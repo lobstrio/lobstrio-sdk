@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Archived on 26 November 2026.** This SDK speaks to the API v1 (squids, tasks, runs) and gets no more updates. It still installs and still works. For anything new, use the [API v2](https://docs.lobstr.io): one call per operation, JSON back in seconds, built for agents.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/lobstrio/lobstrio-sdk/master/.github/logo.svg" alt="Lobstr.io" width="80"><br>
   <strong>lobstrio-sdk</strong><br>
